@@ -1,0 +1,10 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; color: #20263a; background: #f5f7fb; }
+header, main, footer { max-width: 900px; margin: auto; }
+header { padding: 22px 0; display: flex; justify-content: space-between; align-items: center; }
+nav { display: flex; gap: 18px; } nav a { color: #4667e8; text-decoration: none; font-weight: bold; }
+main { display: grid; grid-template-columns: 1fr 220px; gap: 16px; }
+section, aside, article { background: white; border: 1px solid #e4e7ef; border-radius: 10px; }
+section { grid-column: 1; padding: 16px; } aside { grid-column: 2; grid-row: 1 / span 2; padding: 16px; }
+article { margin-top: 10px; padding: 14px; } article h3 { margin: 0 0 5px; } article p { margin: 0; color: #777f93; }
+footer { padding: 20px 0; color: #777f93; }
